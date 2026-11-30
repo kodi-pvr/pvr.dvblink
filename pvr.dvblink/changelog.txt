@@ -1,3 +1,6 @@
+23.0.0
+- Initial Kodi v23 Q release
+
 v22.3.2
 - Updated TinyXML2 from 9.0.0 to 11.0.0
 - Updated translations
